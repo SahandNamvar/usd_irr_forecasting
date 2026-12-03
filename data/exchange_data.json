@@ -1,8 +1,8 @@
 {
     "meta": {
-        "total_records": 4018,
-        "last_update": "2026-12-01",
-        "last_close_price": 2950210,
+        "total_records": 4019,
+        "last_update": "2026-12-02",
+        "last_close_price": 2950000,
         "lowest_close_price": 13350,
         "data_range": [
             "2011",
@@ -16084,6 +16084,10 @@
             {
                 "time": "2026-12-01",
                 "value": 2950210
+            },
+            {
+                "time": "2026-12-02",
+                "value": 2950000
             }
         ],
         "candlestick_chart": [
@@ -44212,11 +44216,26 @@
                 "high": 2950210,
                 "low": 2950000,
                 "close": 2950210
+            },
+            {
+                "time": "2026-12-02",
+                "open": 2950300,
+                "high": 2988000,
+                "low": 2950000,
+                "close": 2950000
             }
         ]
     },
     "tables": {
         "recent_rates": [
+            {
+                "Gregorian Date": "2026-12-02",
+                "Persian Date": "1405/09/11",
+                "Open Price": 2950300,
+                "Low Price": 2950000,
+                "High Price": 2988000,
+                "Close Price": 2950000
+            },
             {
                 "Gregorian Date": "2026-12-01",
                 "Persian Date": "1405/09/10",
@@ -44288,14 +44307,6 @@
                 "Low Price": 2666300,
                 "High Price": 2689700,
                 "Close Price": 2673750
-            },
-            {
-                "Gregorian Date": "2026-11-21",
-                "Persian Date": "1405/08/30",
-                "Open Price": 2721800,
-                "Low Price": 2687300,
-                "High Price": 2722800,
-                "Close Price": 2689600
             }
         ]
     }

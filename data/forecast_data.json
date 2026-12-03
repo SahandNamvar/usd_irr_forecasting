@@ -4987,5 +4987,20 @@
             2778885
         ],
         "trend": "down"
+    },
+    {
+        "date": "2026-12-03",
+        "weekend": false,
+        "status": "market open",
+        "forecast": 2744467,
+        "ci_68": [
+            2714436,
+            2774498
+        ],
+        "ci_95": [
+            2685606,
+            2803328
+        ],
+        "trend": "down"
     }
 ]
