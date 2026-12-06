@@ -1,15 +1,15 @@
 {
     "meta": {
-        "total_records": 4020,
-        "last_update": "2026-12-03",
-        "last_close_price": 2940500,
+        "total_records": 4021,
+        "last_update": "2026-12-05",
+        "last_close_price": 2940000,
         "lowest_close_price": 13350,
         "data_range": [
             "2011",
             "2026"
         ],
-        "change_amount_yesterday": 9500,
-        "change_percent_yesterday": 0.32
+        "change_amount_yesterday": 500,
+        "change_percent_yesterday": 0.02
     },
     "charts": {
         "line_area_chart": [
@@ -16092,6 +16092,10 @@
             {
                 "time": "2026-12-03",
                 "value": 2940500
+            },
+            {
+                "time": "2026-12-05",
+                "value": 2940000
             }
         ],
         "candlestick_chart": [
@@ -44234,11 +44238,26 @@
                 "high": 2940500,
                 "low": 2940000,
                 "close": 2940500
+            },
+            {
+                "time": "2026-12-05",
+                "open": 2940000,
+                "high": 2940000,
+                "low": 2940000,
+                "close": 2940000
             }
         ]
     },
     "tables": {
         "recent_rates": [
+            {
+                "Gregorian Date": "2026-12-05",
+                "Persian Date": "1405/09/14",
+                "Open Price": 2940000,
+                "Low Price": 2940000,
+                "High Price": 2940000,
+                "Close Price": 2940000
+            },
             {
                 "Gregorian Date": "2026-12-03",
                 "Persian Date": "1405/09/12",
@@ -44310,14 +44329,6 @@
                 "Low Price": 2787000,
                 "High Price": 2852000,
                 "Close Price": 2838900
-            },
-            {
-                "Gregorian Date": "2026-11-23",
-                "Persian Date": "1405/09/02",
-                "Open Price": 2714750,
-                "Low Price": 2707300,
-                "High Price": 2719700,
-                "Close Price": 2709700
             }
         ]
     }
